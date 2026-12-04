@@ -1,6 +1,6 @@
 # STATUS.md — project memory
 
-_Last updated: 2026-11-24, morning._ Current state only. History belongs in git and DECISIONS.md.
+_Last updated: 2026-12-04._ Current state only. History belongs in git and DECISIONS.md.
 
 ## Where things stand
 - **Hardware:** Kyle has a **Ulanzi TC002** (52x16) and a **Raspberry Pi 5** (D-0010). **The
@@ -375,6 +375,9 @@ _Last updated: 2026-11-24, morning._ Current state only. History belongs in git 
   docs cite the new ones) and pushed to a fresh repo. The pre-rewrite copy, Gmail and all, is
   kept private as `mcgaheyk/ProjectArthur-old`. **No agent has followed the setup guide yet;
   only its config edits were tried, on a copy.**
+- **The product name is Furbeacon, with a logo (D-0037, 2026-12-04).** The logo's files
+  (SVG masters, PNGs, app icons, favicon, colour values) and how to use them are in
+  `brand/`. Nothing in the README, the studio or the code uses the name or the logo yet.
 - **Not built:** night dimming, food and water. The
   Pi deployment is now only a fallback (the unit `scripts/arthur-feeder.service` is written
   but has never run). See Later.
