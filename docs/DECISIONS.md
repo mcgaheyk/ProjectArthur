@@ -930,3 +930,32 @@ read at a time, wherever it falls: a 12.8 KB segment cost under 41 ms on the clo
 **On the clock** since 10:00 on 2026-11-24 with D-0035 (commit `bdc2c69`); a restart made
 to test it carried the numbering on and the follower kept its place
 (`docs/reference/onclock.md`, "The log on the flash, on the clock").
+
+## D-0037 — The product is called Furbeacon, and this is its logo
+
+**2026-12-04.** Kyle named the product **Furbeacon** and chose its logo. The repository,
+the package and the docs keep the working name ProjectArthur; Arthur is still the cat.
+- **Icon:** a pair of ears as one line, over a signal arc and a dot.
+- **Wordmark:** `FURBEACON` in Silkscreen Regular caps, in a horizontal and a stacked
+  lockup. The name is set larger against a slightly smaller icon.
+- **Colours:** ink `#17151F` and orange `#E96C00` on white; off-white `#F7F2EA` and
+  apricot `#FF9438` on near-black `#121114`.
+- The files, the colour values and the rules for using them are in `brand/`.
+
+**Why.** The name had to work for more pets and devices than a litter box, be easy to
+spell when heard, and sit nowhere near Whisker's names. The mark says pet and LED device
+with nothing drawn literally: Kyle did not want a beacon or a lighthouse in it. He liked
+apricot best of ten oranges, but it is 2.2:1 on white and he asked for accessible
+contrast, so white grounds get a deeper orange of the same hue at 3.2:1 (graphics and
+large text need 3:1); apricot stays on black at 8.6:1.
+
+**Rejected.**
+- One orange for both grounds (`#EB5E0F`, 3.4:1 and 5.5:1): passes, but it is not the
+  apricot he chose.
+- A cat's eye, a pixel F, a lighthouse with a cat for its lamp, and some thirty other
+  marks over three rounds.
+- Brown, cream and sand palettes: he wanted shades of orange on white and black only.
+
+**Accepted.** Two oranges to keep straight. Orange lettering on white (the two-tone
+stacked logo) passes only at large sizes; small orange text on white needs `#BD5700`.
+Trademark checks covered the US only; EU, UK and WIPO are not yet checked.

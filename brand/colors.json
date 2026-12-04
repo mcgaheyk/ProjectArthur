@@ -1,0 +1,11 @@
+{
+  "ink": "#17151F",
+  "paper": "#F7F2EA",
+  "white": "#FFFFFF",
+  "black": "#121114",
+  "orange": {
+    "onLight": "#E96C00",
+    "onDark": "#FF9438",
+    "textOnLight": "#BD5700"
+  }
+}

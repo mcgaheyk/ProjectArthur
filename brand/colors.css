@@ -1,0 +1,10 @@
+/* Furbeacon brand colours. See README.md for which to use where. */
+:root {
+  --fb-ink: #17151F;            /* lettering and ear line on light grounds */
+  --fb-paper: #F7F2EA;          /* lettering and ear line on dark grounds */
+  --fb-white: #FFFFFF;          /* light ground */
+  --fb-black: #121114;          /* dark ground */
+  --fb-orange-on-light: #E96C00;      /* signal and dot on white, 3.2:1 */
+  --fb-orange-on-dark: #FF9438;       /* signal and dot on black, 8.6:1 */
+  --fb-orange-text-on-light: #BD5700; /* small orange text on white, 4.6:1 */
+}
